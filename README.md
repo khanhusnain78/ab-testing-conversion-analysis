@@ -3,6 +3,12 @@
 ## Objective
 To determine whether a new webpage improves conversion rate.
 
+## Key Insights
+
+- The conversion rate difference between the old and new page is very small.
+- Statistical testing shows that this difference is not significant.
+- The new page does not outperform the old page.
+
 ## Tools Used
 - Python
 - Pandas
